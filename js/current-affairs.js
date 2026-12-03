@@ -1,9 +1,9 @@
-// Auto-generated — 01 December 2026
+// Auto-generated — 03 December 2026
 (function(){
   const dateEl = document.getElementById('ca-date');
   const listEl = document.getElementById('ca-items');
-  if(dateEl) dateEl.textContent = '📅 01 December 2026';
+  if(dateEl) dateEl.textContent = '📅 03 December 2026';
   if(!listEl) return;
-  const NEWS = [{"title": "लोकसभा में परिसीमन बिल पास, पक्ष विपक्ष में पड़े इतने वोट", "link": "https://www.bbc.com/hindi/articles/cmqlqk3r77rzo?at_medium=RSS&at_campaign=rss"}, {"title": "परिसीमन से जुड़े बिल पास होने के बाद एनडीए की महिला सांसदों ने पीएम मोदी का जताया आभार", "link": "https://www.bbc.co.uk/hindi/live/cqjd70g4mn21t?at_medium=RSS&at_campaign=rss"}, {"title": "परिसीमन बिल: राहुल गांधी का बीजेपी पर सुप्रिया सुले को डराने का आरोप, अमित शाह और सुले का पलटवार, वोटिंग से ठीक पहले क्या हुआ?", "link": "https://www.bbc.com/hindi/articles/cm93rn750955o?at_medium=RSS&at_campaign=rss"}, {"title": "Zero plan fund allotment forces Kochi Corporation to opt for overdraft", "link": "https://www.thehindu.com/news/national/kerala/zero-plan-fund-allotment-forces-kochi-corporation-to-opt-for-overdraft/article71765458.ece"}, {"title": "HC quashes FIR against Balmoor Venkat", "link": "https://www.thehindu.com/news/national/telangana/hc-quashes-fir-against-balmoor-venkat/article71766243.ece"}];
+  const NEWS = [{"title": "परिसीमन: उत्तर बनाम दक्षिण भारत, किसकी कितनी हिस्सेदारी, किस राज्य पर क्या असर? जानें 5 अहम बातें", "link": "https://www.bbc.com/hindi/articles/cmjrejq0p788o?at_medium=RSS&at_campaign=rss"}, {"title": "पेंटागन का दावा: चीन ने अंतरिक्ष में इस्तेमाल होने वाले नए हथियार का परीक्षण किया", "link": "https://www.bbc.co.uk/hindi/live/cmze78yn477yt?at_medium=RSS&at_campaign=rss"}, {"title": "लोकसभा में परिसीमन बिल पर हुई वोटिंग को किस तरह देखते हैं योगेंद्र यादव?- इंटरव्यू", "link": "https://www.bbc.com/hindi/watch/c6jrejpxg25vo?at_medium=RSS&at_campaign=rss"}, {"title": "Bengaluru has 80,200 swanky ‘ghost homes’ priced at ₹2 crore and above", "link": "https://www.thehindu.com/news/national/karnataka/bengaluru-has-80200-swanky-ghost-homes-priced-at-1-crore-and-above/article71770505.ece"}, {"title": "When Warren Buffett visited Bengaluru and promised to return at 100", "link": "https://www.thehindu.com/news/national/karnataka/when-warren-buffett-visited-bengaluru-and-promised-to-return-at-100/article71769779.ece"}];
   listEl.innerHTML = NEWS.map(n => '<li><a href="' + n.link + '" target="_blank" style="color:inherit;text-decoration:none;">' + n.title + ' →</a></li>').join('');
 })();
